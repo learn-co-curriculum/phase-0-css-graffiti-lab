@@ -1,1 +1,25 @@
 /* write your override styles here */
+body #wall #tag-2{
+    background: none;
+}
+
+body div#wall #tag-3.slick {
+background: none;
+}
+
+body #wall #tag-4{
+    background: none;
+}
+
+body div#wall .parent #tag-5.slick{
+    background: none;
+}
+body div#wall div.parent div:last-child div#tag-6{
+    background: none;
+}
+body #wall .tag-1{
+    background: none;
+}
+body div#wall div.parent div > #tag-7.slick{
+    background: none;
+}
