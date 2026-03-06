@@ -1,1 +1,38 @@
 /* write your override styles here */
+.tag-1 {
+  background: url(../images/tag-1.png) no-repeat;
+  z-index: 7;
+  display: block;
+}
+#wall .tag-1 {
+  display: none;
+}
+
+  /* issues removing the subsequest tags image from the wall */
+
+.tag-2 {  display: none;
+}   
+
+.tag-3 {
+  background: url(./images/tag-3.png) no-repeat; 
+  z-index: 5;
+  display: block;
+}
+#slickwicked .tag-3 {
+  display: none;
+}
+#wall .tag-4 {
+  display: none;
+}
+.tag-5 {
+  background: url(./images/tag-5.png) no-repeat; 
+  z-index: 7;
+  display: block;
+} 
+#wall .tag-6 {
+  display: none;
+}
+#wall .tag-7 {
+  display: none;
+}                     
+/
